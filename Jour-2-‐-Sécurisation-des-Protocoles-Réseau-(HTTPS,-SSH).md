@@ -1,7 +1,3 @@
-Voici un corrigé détaillé répondant aux objectifs demandés :  
-
----
-
 # 🔥 **Firewalls et VPNs : Sécurisation des Réseaux**  
 
 ## 🔹 1. Qu'est-ce qu'un Firewall ?  
