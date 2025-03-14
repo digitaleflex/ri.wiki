@@ -1,7 +1,3 @@
-Voici un corrigé type pour l'exercice sur l'utilisation de **Wireshark** pour analyser le trafic réseau et identifier les failles de sécurité possibles :
-
----
-
 # **Analyse du Trafic Réseau avec Wireshark et Identification des Failles de Sécurité**
 
 ## **Objectifs :**
